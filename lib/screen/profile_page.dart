@@ -1,0 +1,142 @@
+import 'package:flutter/material.dart';
+import 'package:namo_app/screen/profile_edit_page.dart';
+import 'package:namo_app/screen/support.dart';
+
+class MyProfile extends StatelessWidget {
+  const MyProfile({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+        backgroundColor: Colors.indigo[900],
+        body: SingleChildScrollView(
+          child: Column(
+            children: [
+              Padding(
+                padding: const EdgeInsets.only(left: 30, top: 50),
+                child: Text(
+                  'Profile',
+                  style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 24,
+                      fontWeight: FontWeight.w600),
+                ),
+              ),
+              Padding(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 30, vertical: 30),
+                child: Stack(children: [
+                  Container(
+                    height: 75,
+                    width: 284,
+                    decoration: BoxDecoration(
+                        color: Colors.blue[900],
+                        borderRadius: BorderRadius.circular(5)),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.all(10),
+                    child: Container(
+                      child: Image.asset('assets/images/Ellipse.png'),
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.only(left: 90, top: 20),
+                    child: Container(
+                      child: Text('User \n xxxxxxx8789'),
+                    ),
+                  ),
+                ]),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(15),
+                child: MaterialButton(
+                  height: 50,
+                  minWidth: 550,
+                  onPressed: () {},
+                  child: Text(
+                    'My Account',
+                    style: TextStyle(
+                        color: Colors.indigo[900],
+                        fontSize: 18,
+                        fontWeight: FontWeight.w900),
+                  ),
+                  color: Colors.white,
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(15),
+                child: MaterialButton(
+                  height: 50,
+                  minWidth: 550,
+                  onPressed: () {
+                    Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (context) => Myprofile_edit()));
+                  },
+                  child: Text(
+                    'Edit Profile',
+                    style: TextStyle(
+                        color: Colors.indigo[900],
+                        fontSize: 18,
+                        fontWeight: FontWeight.w900),
+                  ),
+                  color: Colors.white,
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(15),
+                child: MaterialButton(
+                  height: 50,
+                  minWidth: 550,
+                  onPressed: () {
+                    Navigator.push(context,
+                        MaterialPageRoute(builder: (context) => Mysupport()));
+                  },
+                  child: Text(
+                    'Help & Support',
+                    style: TextStyle(
+                        color: Colors.indigo[900],
+                        fontSize: 18,
+                        fontWeight: FontWeight.w900),
+                  ),
+                  color: Colors.white,
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(15),
+                child: MaterialButton(
+                  height: 50,
+                  minWidth: 550,
+                  onPressed: () {},
+                  child: Text(
+                    'Logout',
+                    style: TextStyle(
+                        color: Colors.indigo[900],
+                        fontSize: 18,
+                        fontWeight: FontWeight.w900),
+                  ),
+                  color: Colors.white,
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(15),
+                child: MaterialButton(
+                  height: 50,
+                  minWidth: 550,
+                  onPressed: () {},
+                  child: Text(
+                    'About',
+                    style: TextStyle(
+                        color: Colors.indigo[900],
+                        fontSize: 18,
+                        fontWeight: FontWeight.w900),
+                  ),
+                  color: Colors.white,
+                ),
+              ),
+            ],
+          ),
+        ));
+  }
+}

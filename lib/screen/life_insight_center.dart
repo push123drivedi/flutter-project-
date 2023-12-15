@@ -1,0 +1,245 @@
+import 'package:flutter/gestures.dart';
+import 'package:flutter/material.dart';
+import 'package:namo_app/home_page.dart';
+import 'package:namo_app/screen/profile_page.dart';
+import 'package:namo_app/screen/support.dart';
+
+class Mylife_insight_center extends StatelessWidget {
+  const Mylife_insight_center({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.indigo[600],
+      body: SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        child: Column(
+          children: [
+            SizedBox(
+              height: 60,
+            ),
+            Center(
+              child: Container(
+                child: Text(
+                  "Life_insight_page",
+                  style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 26,
+                      fontWeight: FontWeight.w900),
+                ),
+              ),
+            ),
+            SizedBox(
+              height: 50,
+            ),
+            Row(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(left: 10),
+                  child: Container(
+                    decoration: BoxDecoration(
+                        borderRadius: BorderRadiusDirectional.circular(5),
+                        color: Colors.blue[900]),
+                    height: 90,
+                    width: 120,
+                    child: Image.asset(
+                      'assets/images/hwthr.png',
+                      fit: BoxFit.fill,
+                    ),
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsetsDirectional.only(start: 20),
+                ),
+                Container(
+                  decoration: BoxDecoration(
+                      borderRadius: BorderRadiusDirectional.circular(5),
+                      color: Colors.blue[900]),
+                  height: 90,
+                  width: 120,
+                  child: Image.asset(
+                    'assets/images/mshmhr.png',
+                    fit: BoxFit.fill,
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsets.only(left: 20),
+                ),
+                Container(
+                  decoration: BoxDecoration(
+                      borderRadius: BorderRadiusDirectional.circular(5),
+                      color: Colors.blue[900]),
+                  height: 90,
+                  width: 120,
+                  child: Image.asset(
+                    'assets/images/gsahr.png',
+                    fit: BoxFit.fill,
+                  ),
+                ),
+              ],
+            ),
+            SizedBox(
+              height: 50,
+            ),
+            Row(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(left: 10),
+                  child: Container(
+                    decoration: BoxDecoration(
+                        borderRadius: BorderRadiusDirectional.circular(5),
+                        color: Colors.blue[900]),
+                    height: 90,
+                    width: 120,
+                    child: Image.asset(
+                      'assets/images/cehr.png',
+                      fit: BoxFit.fill,
+                    ),
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsetsDirectional.only(start: 20),
+                ),
+                Container(
+                  decoration: BoxDecoration(
+                      borderRadius: BorderRadiusDirectional.circular(5),
+                      color: Colors.blue[900]),
+                  height: 90,
+                  width: 120,
+                  child: Image.asset(
+                    'assets/images/erhr.png',
+                    fit: BoxFit.fill,
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsets.only(left: 20),
+                ),
+                Container(
+                  decoration: BoxDecoration(
+                      borderRadius: BorderRadiusDirectional.circular(5),
+                      color: Colors.blue[900]),
+                  height: 90,
+                  width: 120,
+                  child: Image.asset(
+                    'assets/images/nrhr.png',
+                    fit: BoxFit.fill,
+                  ),
+                ),
+              ],
+            ),
+            SizedBox(
+              height: 50,
+            ),
+            Row(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(left: 10),
+                  child: Container(
+                    decoration: BoxDecoration(
+                        borderRadius: BorderRadiusDirectional.circular(5),
+                        color: Colors.blue[900]),
+                    height: 90,
+                    width: 120,
+                    child: Image.asset(
+                      'assets/images/fahr.png',
+                      fit: BoxFit.fill,
+                    ),
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsetsDirectional.only(start: 20),
+                ),
+                Container(
+                  decoration: BoxDecoration(
+                      borderRadius: BorderRadiusDirectional.circular(5),
+                      color: Colors.blue[900]),
+                  height: 90,
+                  width: 120,
+                  child: Image.asset(
+                    'assets/images/iwdhr.png',
+                    fit: BoxFit.fill,
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsets.only(left: 20),
+                ),
+                Container(
+                  decoration: BoxDecoration(
+                      borderRadius: BorderRadiusDirectional.circular(5),
+                      color: Colors.blue[900]),
+                  height: 90,
+                  width: 120,
+                  child: Image.asset(
+                    'assets/images/pradhr.png',
+                    fit: BoxFit.fill,
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+      bottomNavigationBar: BottomAppBar(
+        shape: CircularNotchedRectangle(),
+        child: Container(
+          decoration: BoxDecoration(color: Colors.blue[900]),
+          height: 60,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: <Widget>[
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  SizedBox(
+                    width: 15,
+                  ),
+                  MaterialButton(
+                    onPressed: () {
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => MyhomePage()));
+                    },
+                    minWidth: 110,
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.home),
+                      ],
+                    ),
+                  ),
+                  MaterialButton(
+                    onPressed: () {
+                      Navigator.push(context,
+                          MaterialPageRoute(builder: (context) => Mysupport()));
+                    },
+                    minWidth: 110,
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.chat),
+                      ],
+                    ),
+                  ),
+                  MaterialButton(
+                    onPressed: () {
+                      Navigator.push(context,
+                          MaterialPageRoute(builder: (context) => MyProfile()));
+                    },
+                    minWidth: 110,
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.people),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

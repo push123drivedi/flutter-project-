@@ -1,0 +1,210 @@
+import 'package:flutter/material.dart';
+import 'package:namo_app/home_page.dart';
+import 'package:namo_app/screen/profile_page.dart';
+import 'package:namo_app/screen/support.dart';
+
+class Myconsumer extends StatelessWidget {
+  const Myconsumer({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Color.fromARGB(255, 54, 77, 207),
+      body: Column(children: [
+        SizedBox(
+          height: 50,
+        ),
+        Container(
+          child: Row(
+            children: [
+              Column(
+                children: [
+                  Text(
+                    "Welcome ",
+                    style: TextStyle(
+                        color: Colors.white,
+                        fontSize: 40,
+                        fontWeight: FontWeight.w600),
+                  ),
+                  Text(
+                    "User",
+                    style: TextStyle(
+                        color: Colors.white,
+                        fontSize: 40,
+                        fontWeight: FontWeight.w700),
+                  ),
+                ],
+              ),
+              Image.asset('assets/images/heart.png')
+            ],
+          ),
+        ),
+        SizedBox(
+          height: 30,
+        ),
+        Row(children: [
+          Padding(
+            padding: const EdgeInsets.only(left: 10),
+            child: Image.asset('assets/images/daily.png'),
+          ),
+          Padding(
+            padding: EdgeInsets.only(left: 20),
+            child: Image.asset('assets/images/upload.png'),
+          ),
+          Padding(
+            padding: EdgeInsets.only(left: 20),
+            child: Image.asset('assets/images/location.png'),
+          ),
+        ]),
+        SizedBox(
+          height: 30,
+        ),
+        Row(children: [
+          Padding(
+            padding: const EdgeInsets.only(left: 10),
+            child: Image.asset(
+              'assets/images/activity1.png',
+            ),
+          ),
+          Padding(
+            padding: EdgeInsets.only(left: 20),
+            child: Image.asset('assets/images/activity2.png'),
+          ),
+          Padding(
+            padding: EdgeInsets.only(left: 20),
+            child: Image.asset('assets/images/community.png'),
+          ),
+        ]),
+        SizedBox(
+          height: 30,
+        ),
+        Row(children: [
+          Padding(
+            padding: const EdgeInsets.only(left: 10),
+            child: Image.asset(
+              'assets/images/personalize.png',
+            ),
+          ),
+          Padding(
+            padding: EdgeInsets.only(left: 20),
+            child: Image.asset('assets/images/reward.png'),
+          ),
+          Padding(
+            padding: EdgeInsets.only(left: 20),
+            child: Image.asset('assets/images/social.png'),
+          ),
+        ]),
+        SizedBox(
+          height: 30,
+        ),
+        Padding(
+          padding: EdgeInsets.only(left: 0),
+          child: Container(
+            height: 75,
+            width: 338,
+            decoration: BoxDecoration(
+                borderRadius: BorderRadiusDirectional.circular(5),
+                color: Colors.blue[500]),
+            child: Image.asset('assets/images/education.png'),
+          ),
+        ),
+        SizedBox(
+          height: 20,
+        ),
+        Padding(
+          padding: EdgeInsets.only(left: 0),
+          child: Container(
+            height: 75,
+            width: 338,
+            decoration: BoxDecoration(
+                borderRadius: BorderRadiusDirectional.circular(5),
+                color: Colors.blue[500]),
+            child: Row(
+              children: [
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(start: 20),
+                  child: Text(
+                    'Camera',
+                    style: TextStyle(
+                        color: Colors.white,
+                        fontSize: 30,
+                        fontWeight: FontWeight.w300),
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsetsDirectional.only(start: 100),
+                  child: Icon(
+                    Icons.camera_alt,
+                    color: Colors.black,
+                    size: 40,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        )
+      ]),
+      bottomNavigationBar: BottomAppBar(
+  shape: CircularNotchedRectangle(),
+  child: Container(
+    decoration: BoxDecoration(color: Colors.blue[900]),
+    height: 60,
+    child: Row(
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      children: <Widget>[
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            SizedBox(
+              width: 15,
+            ),
+            MaterialButton(
+              onPressed: () {
+                Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                        builder: (context) => MyhomePage()));
+              },
+              minWidth: 110,
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Icon(Icons.home),
+                ],
+              ),
+            ),
+            MaterialButton(
+              onPressed: () {
+                Navigator.push(context,
+                    MaterialPageRoute(builder: (context) => Mysupport()));
+              },
+              minWidth: 110,
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Icon(Icons.chat),
+                ],
+              ),
+            ),
+            MaterialButton(
+              onPressed: () {
+                Navigator.push(context,
+                    MaterialPageRoute(builder: (context) => MyProfile()));
+              },
+              minWidth: 110,
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Icon(Icons.people),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ],
+    ),
+  ),
+),
+    );
+  }
+}
