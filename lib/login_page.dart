@@ -1,125 +1,98 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:namo_app/home_page.dart';
 import 'package:namo_app/screen/signup_page.dart';
+import 'package:google_sign_in/google_sign_in.dart';
 
-class MyLogin extends StatelessWidget {
+class MyLogin extends StatefulWidget {
+  @override
+  State<MyLogin> createState() => _MyLoginState();
+}
+
+class _MyLoginState extends State<MyLogin> {
+  bool isloading = false;
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-        backgroundColor: Colors.indigo[900],
-        body: SingleChildScrollView(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              Padding(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 230, vertical: 20),
-                child: Container(
-                  height: 90,
-                  width: 181,
-                  child: Text(
-                    "NAMASTE \n    INDIA",
-                    style: TextStyle(
-                        fontSize: 26,
-                        fontWeight: FontWeight.w900,
-                        color: Colors.white),
+    Future<UserCredential> signInWithGoogle() async {
+      setState(() {
+        isloading = true;
+      });
+      final GoogleSignInAccount? googleUser = await GoogleSignIn().signIn();
+
+      final GoogleSignInAuthentication? googleAuth =
+          await googleUser?.authentication;
+
+      final Credential = GoogleAuthProvider.credential(
+        accessToken: googleAuth?.accessToken,
+        idToken: googleAuth?.idToken,
+      );
+      setState(() {
+        isloading = false;
+      });
+
+      return await FirebaseAuth.instance.signInWithCredential(Credential);
+    }
+
+    return Stack(
+      children: [
+        Scaffold(
+          backgroundColor: Colors.indigo[900],
+          body: SingleChildScrollView(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                Padding(
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 230, vertical: 20),
+                  child: Container(
+                    height: 90,
+                    width: 181,
+                    child: Text(
+                      "NAMASTE \n    INDIA",
+                      style: TextStyle(
+                          fontSize: 26,
+                          fontWeight: FontWeight.w900,
+                          color: Colors.white),
+                    ),
                   ),
                 ),
-              ),
-              Container(
-                child: Image.asset(
-                  "assets/images/login.png",
-                  height: 200,
-                  width: 226,
+                Container(
+                  child: Image.asset(
+                    "assets/images/login.png",
+                    height: 200,
+                    width: 226,
+                  ),
                 ),
-              ),
-              SizedBox(
-                height: 40,
-              ),
-              Container(
-                height: 430,
-                width: double.infinity,
-                decoration: BoxDecoration(
-                    color: Colors.white,
-                    borderRadius: BorderRadius.only(
-                        topLeft: Radius.circular(10),
-                        topRight: Radius.circular(10))),
-                child: Padding(
-                  padding: const EdgeInsets.only(top: 30),
-                  child: Column(
-                    children: [
-                      Padding(
-                        padding: const EdgeInsets.symmetric(
-                            vertical: 30, horizontal: 10),
-                        child: TextFormField(
-                          decoration: InputDecoration(
-                              hintText: "username/email",
-                              border: OutlineInputBorder(
-                                  borderRadius:
-                                      BorderRadius.all(Radius.circular(5)))),
-                        ),
-                      ),
-                      Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 10),
-                        child: TextFormField(
-                          decoration: InputDecoration(
-                              prefixIcon: Icon(Icons.lock),
-                              suffixIcon: Icon(Icons.remove_red_eye),
-                              errorText: null,
-                              hintText: "Password",
-                              border: OutlineInputBorder(
-                                  borderRadius:
-                                      BorderRadius.all(Radius.circular(5)))),
-                        ),
-                      ),
-                      Padding(
-                        padding: const EdgeInsets.only(top: 15),
-                        child: Row(
-                          children: [
-                            Padding(
-                              padding: const EdgeInsets.only(left: 20),
-                              child: Text('Remember Me'),
-                            ),
-                            SizedBox(
-                              width: 160,
-                            ),
-                            Text('Forgot Password')
-                          ],
-                        ),
-                      ),
-                      SizedBox(
-                        height: 10,
-                      ),
-                      ElevatedButton(
-                          onPressed: () {
-                            Navigator.push(
-                                context,
-                                MaterialPageRoute(
-                                    builder: (context) => MyhomePage()));
-                          },
-                          child: Text('LOGIN')),
-                      SizedBox(
-                        height: 15,
-                      ),
-                      Container(
-                          child: InkWell(
-                        onTap: () {
-                          Navigator.push(
-                              context,
-                              MaterialPageRoute(
-                                  builder: (context) => MySignup()));
+                SizedBox(
+                  height: 300,
+                ),
+                Padding(
+                  padding:
+                      const EdgeInsets.symmetric(vertical: 20, horizontal: 69),
+                  child: Container(
+                      height: 50,
+                      width: 228,
+                      decoration: BoxDecoration(
+                          color: const Color.fromRGBO(101, 99, 99, 100),
+                          borderRadius: BorderRadius.circular(9)),
+                      child: TextButton(
+                        onPressed: () {
+                          signInWithGoogle();
                         },
-                        child: Text(
-                          'Don’t have account? Create a new account',
-                          style: TextStyle(fontSize: 16),
+                        child: const Text(
+                          'Login',
+                          style: TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.w700,
+                              fontSize: 24),
                         ),
-                      ))
-                    ],
-                  ),
-                ),
-              ),
-            ],
+                      )),
+                )
+              ],
+            ),
           ),
-        ));
+        ),
+      ],
+    );
   }
 }

@@ -1,10 +1,17 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:namo_app/login_page.dart';
 import 'package:namo_app/screen/profile_edit_page.dart';
 import 'package:namo_app/screen/support.dart';
 
-class MyProfile extends StatelessWidget {
+class MyProfile extends StatefulWidget {
   const MyProfile({super.key});
 
+  @override
+  State<MyProfile> createState() => _MyProfileState();
+}
+
+class _MyProfileState extends State<MyProfile> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -108,7 +115,11 @@ class MyProfile extends StatelessWidget {
                 child: MaterialButton(
                   height: 50,
                   minWidth: 550,
-                  onPressed: () {},
+                  onPressed: () {
+                    FirebaseAuth.instance.signOut();
+                    Navigator.push(context,
+                        MaterialPageRoute(builder: (context) => MyLogin()));
+                  },
                   child: Text(
                     'Logout',
                     style: TextStyle(

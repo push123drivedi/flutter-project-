@@ -3,9 +3,14 @@ import 'package:namo_app/home_page.dart';
 import 'package:namo_app/screen/profile_page.dart';
 import 'package:namo_app/screen/support.dart';
 
-class Mysurvey_section extends StatelessWidget {
+class Mysurvey_section extends StatefulWidget {
   const Mysurvey_section({super.key});
 
+  @override
+  State<Mysurvey_section> createState() => _Mysurvey_sectionState();
+}
+
+class _Mysurvey_sectionState extends State<Mysurvey_section> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

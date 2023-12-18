@@ -4,9 +4,14 @@ import 'package:namo_app/screen/dashboard.dart';
 import 'package:namo_app/screen/profile_page.dart';
 import 'package:namo_app/screen/support.dart';
 
-class MyGovtPolicy extends StatelessWidget {
+class MyGovtPolicy extends StatefulWidget {
   const MyGovtPolicy({super.key});
 
+  @override
+  State<MyGovtPolicy> createState() => _MyGovtPolicyState();
+}
+
+class _MyGovtPolicyState extends State<MyGovtPolicy> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:namo_app/screen/consumer.dart';
 
-class MYregister_page extends StatelessWidget {
+class MYregister_page extends StatefulWidget {
   const MYregister_page({super.key});
 
+  @override
+  State<MYregister_page> createState() => _MYregister_pageState();
+}
+
+class _MYregister_pageState extends State<MYregister_page> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

@@ -1,12 +1,16 @@
-import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:namo_app/home_page.dart';
 import 'package:namo_app/screen/profile_page.dart';
 import 'package:namo_app/screen/support.dart';
 
-class Mylife_insight_center extends StatelessWidget {
+class Mylife_insight_center extends StatefulWidget {
   const Mylife_insight_center({super.key});
 
+  @override
+  State<Mylife_insight_center> createState() => _Mylife_insight_centerState();
+}
+
+class _Mylife_insight_centerState extends State<Mylife_insight_center> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:namo_app/screen/consumer.dart';
 
-class Myprofile_edit extends StatelessWidget {
+class Myprofile_edit extends StatefulWidget {
   const Myprofile_edit({super.key});
 
+  @override
+  State<Myprofile_edit> createState() => _Myprofile_editState();
+}
+
+class _Myprofile_editState extends State<Myprofile_edit> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

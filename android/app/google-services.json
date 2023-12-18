@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920558826674",
+    "project_id": "namo-4644a",
+    "storage_bucket": "namo-4644a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920558826674:android:27116580e9c3bb4f7145ab",
+        "android_client_info": {
+          "package_name": "com.project.namoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvxHIJzY7DzNPirUU4gvoVwasXloFShPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

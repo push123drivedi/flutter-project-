@@ -4,9 +4,14 @@ import 'package:namo_app/screen/profile_page.dart';
 import 'package:namo_app/screen/support.dart';
 import 'package:namo_app/screen/survey_section.dart';
 
-class Mysurvey_page extends StatelessWidget {
+class Mysurvey_page extends StatefulWidget {
   const Mysurvey_page({super.key});
 
+  @override
+  State<Mysurvey_page> createState() => _Mysurvey_pageState();
+}
+
+class _Mysurvey_pageState extends State<Mysurvey_page> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

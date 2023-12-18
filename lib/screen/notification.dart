@@ -1,6 +1,12 @@
 import 'package:flutter/material.dart';
 
-class Notifications_page extends StatelessWidget {
+class Notifications_page extends StatefulWidget {
+  static String routeName = "/notifications";
+  @override
+  State<Notifications_page> createState() => _Notifications_pageState();
+}
+
+class _Notifications_pageState extends State<Notifications_page> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -63,5 +69,6 @@ class Notifications_page extends StatelessWidget {
                       'Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor'),
                 )),
           )
-  ]));}
+        ]));
+  }
 }

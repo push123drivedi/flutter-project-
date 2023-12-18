@@ -1,24 +1,15 @@
-
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
-import 'package:namo_app/screen/Govt_page.dart';
-import 'package:namo_app/screen/consumer.dart';
-import 'package:namo_app/screen/dashboard.dart';
 import 'package:namo_app/home_page.dart';
 import 'package:namo_app/login_page.dart';
-import 'package:namo_app/screen/life_insight_center.dart';
-import 'package:namo_app/screen/notification.dart';
-import 'package:namo_app/screen/page1.dart';
-import 'package:namo_app/screen/profile_edit_page.dart';
 import 'package:namo_app/screen/profile_page.dart';
-import 'package:namo_app/screen/register_page.dart';
 import 'package:namo_app/routes.dart';
-import 'package:namo_app/screen/signup_page.dart';
-import 'package:namo_app/screen/splash_screen.dart';
-import 'package:namo_app/screen/support.dart';
-import 'package:namo_app/screen/survey_page.dart';
-import 'package:namo_app/screen/survey_section.dart';
+import 'package:firebase_core/firebase_core.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
   runApp(const MyApp());
 }
 
@@ -28,27 +19,41 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
+    var firebaseAuth = FirebaseAuth.instance;
+    var userdata = FirebaseFirestore.instance
+        .collection("user")
+        .doc(FirebaseAuth.instance.currentUser?.uid)
+        .get();
     return MaterialApp(
-      home: MyhomePage(),
-      initialRoute: MyRoutes.splash,
-      routes: {
-        MyRoutes.MyGovtPolicy: (context) => MyGovtPolicy(),
-        MyRoutes.Myprofile_edit: (context) => Myprofile_edit(),
-        MyRoutes.splash: (context) => MySplash(),
-        MyRoutes.loginpage: (context) => MyLogin(),
-        MyRoutes.signuppage: (context) => MySignup(),
-        MyRoutes.MyhomePage: (context) => MyhomePage(),
-        MyRoutes.Mydashboard: (context) => Mydashboard(),
-        MyRoutes.MYregister_page: (context) => MYregister_page(),
-        MyRoutes.MyProfile: (context) => MyProfile(),
-        MyRoutes.MyPage: (context) => MyPage(),
-        MyRoutes.Mysurvey_page: (context) => Mysurvey_page(),
-        MyRoutes.Mysurvey_section: (context) => Mysurvey_section(),
-        MyRoutes.Mylife_insight_center: (context) => Mylife_insight_center(),
-        MyRoutes.Myconsumer: (context) => Myconsumer(),
-        MyRoutes.Mysupport: (context) => Mysupport(),
-        MyRoutes.Notifications_page: (context) => Notifications_page(),
-      },
+      home: StreamBuilder(
+          stream: FirebaseAuth.instance.authStateChanges(),
+          builder: (context, AsyncSnapshot<dynamic> snapshot) {
+            if (snapshot.connectionState == ConnectionState.active) {
+              if (snapshot.data == null) {
+                return MyLogin();
+              } else {
+                if (FirebaseFirestore.instance
+                        .collection("users")
+                        .doc(FirebaseAuth.instance.currentUser?.uid)
+                        .snapshots() !=
+                    List.empty()) {
+                  return MyhomePage();
+                } else {
+                  return MyProfile();
+                }
+              }
+            }
+            return Scaffold(
+             
+              body: Center(
+                child: CircularProgressIndicator(
+                  color: Colors.white,
+                ),
+              ),
+            );
+          }),
+      theme: ThemeData(),
+      routes: routes,
     );
   }
 }

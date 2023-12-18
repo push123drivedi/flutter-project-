@@ -1,7 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:namo_app/home_page.dart';
 
-class Mydashboard extends StatelessWidget {
+class Mydashboard extends StatefulWidget {
+  @override
+  State<Mydashboard> createState() => _MydashboardState();
+}
+
+class _MydashboardState extends State<Mydashboard> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(

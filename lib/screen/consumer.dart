@@ -3,9 +3,14 @@ import 'package:namo_app/home_page.dart';
 import 'package:namo_app/screen/profile_page.dart';
 import 'package:namo_app/screen/support.dart';
 
-class Myconsumer extends StatelessWidget {
+class Myconsumer extends StatefulWidget {
   const Myconsumer({super.key});
 
+  @override
+  State<Myconsumer> createState() => _MyconsumerState();
+}
+
+class _MyconsumerState extends State<Myconsumer> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -43,22 +48,24 @@ class Myconsumer extends StatelessWidget {
           height: 30,
         ),
         Row(children: [
+          InkWell(child:
           Padding(
             padding: const EdgeInsets.only(left: 10),
             child: Image.asset('assets/images/daily.png'),
-          ),
+          ),),
+          InkWell(child:
           Padding(
             padding: EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/upload.png'),
-          ),
+          ),),InkWell(child:
           Padding(
             padding: EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/location.png'),
-          ),
+          ),),
         ]),
         SizedBox(
           height: 30,
-        ),
+        ),InkWell(child:
         Row(children: [
           Padding(
             padding: const EdgeInsets.only(left: 10),
@@ -74,10 +81,10 @@ class Myconsumer extends StatelessWidget {
             padding: EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/community.png'),
           ),
-        ]),
+        ]),),
         SizedBox(
           height: 30,
-        ),
+        ),InkWell(child:
         Row(children: [
           Padding(
             padding: const EdgeInsets.only(left: 10),
@@ -93,32 +100,39 @@ class Myconsumer extends StatelessWidget {
             padding: EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/social.png'),
           ),
-        ]),
+        ]),),
         SizedBox(
           height: 30,
         ),
         Padding(
           padding: EdgeInsets.only(left: 0),
-          child: Container(
+          
+          child:InkWell(child: Container(
             height: 75,
             width: 338,
             decoration: BoxDecoration(
                 borderRadius: BorderRadiusDirectional.circular(5),
-                color: Colors.blue[500]),
+                color: Colors.blue[900]),
             child: Image.asset('assets/images/education.png'),
-          ),
+          ),),
         ),
         SizedBox(
           height: 20,
         ),
         Padding(
           padding: EdgeInsets.only(left: 0),
-          child: Container(
+          child:InkWell(
+            onTap: () {
+              setState(() {
+                
+              });
+            },
+            child: Container(
             height: 75,
             width: 338,
             decoration: BoxDecoration(
                 borderRadius: BorderRadiusDirectional.circular(5),
-                color: Colors.blue[500]),
+                color: Colors.blue[900]),
             child: Row(
               children: [
                 Padding(
@@ -142,7 +156,7 @@ class Myconsumer extends StatelessWidget {
               ],
             ),
           ),
-        )
+        ))
       ]),
       bottomNavigationBar: BottomAppBar(
   shape: CircularNotchedRectangle(),
