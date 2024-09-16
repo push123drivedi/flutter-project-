@@ -16,11 +16,11 @@ class _MySignupState extends State<MySignup> {
         body: SingleChildScrollView(
           child: Column(
             children: [
-              SizedBox(
+              const SizedBox(
                 height: 100,
               ),
               Container(
-                child: Text(
+                child: const Text(
                   'Create Account',
                   style: TextStyle(
                       color: Colors.white,
@@ -28,17 +28,17 @@ class _MySignupState extends State<MySignup> {
                       fontWeight: FontWeight.w900),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 50,
               ),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 child: Container(
-                  decoration: BoxDecoration(
+                  decoration: const BoxDecoration(
                       color: Colors.white,
                       borderRadius: BorderRadius.all(Radius.circular(10))),
                   child: TextFormField(
-                    decoration: InputDecoration(
+                    decoration: const InputDecoration(
                         fillColor: Colors.white,
                         hintText: "Name",
                         border: OutlineInputBorder(
@@ -47,17 +47,17 @@ class _MySignupState extends State<MySignup> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 30,
               ),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 child: Container(
-                  decoration: BoxDecoration(
+                  decoration: const BoxDecoration(
                       color: Colors.white,
                       borderRadius: BorderRadius.all(Radius.circular(10))),
                   child: TextFormField(
-                    decoration: InputDecoration(
+                    decoration: const InputDecoration(
                         prefixIcon: Icon(Icons.phone),
                         fillColor: Colors.white,
                         hintText: "Mobile",
@@ -67,17 +67,17 @@ class _MySignupState extends State<MySignup> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 30,
               ),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 child: Container(
-                  decoration: BoxDecoration(
+                  decoration: const BoxDecoration(
                       color: Colors.white,
                       borderRadius: BorderRadius.all(Radius.circular(10))),
                   child: TextFormField(
-                    decoration: InputDecoration(
+                    decoration: const InputDecoration(
                         prefixIcon: Icon(Icons.email),
                         fillColor: Colors.white,
                         hintText: "Email",
@@ -87,17 +87,17 @@ class _MySignupState extends State<MySignup> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 30,
               ),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 child: Container(
-                  decoration: BoxDecoration(
+                  decoration: const BoxDecoration(
                       color: Colors.white,
                       borderRadius: BorderRadius.all(Radius.circular(10))),
                   child: TextFormField(
-                    decoration: InputDecoration(
+                    decoration: const InputDecoration(
                         prefixIcon: Icon(Icons.lock),
                         fillColor: Colors.white,
                         hintText: "Password",
@@ -108,17 +108,17 @@ class _MySignupState extends State<MySignup> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 30,
               ),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 child: Container(
-                  decoration: BoxDecoration(
+                  decoration: const BoxDecoration(
                       color: Colors.white,
                       borderRadius: BorderRadius.all(Radius.circular(10))),
                   child: TextFormField(
-                    decoration: InputDecoration(
+                    decoration: const InputDecoration(
                         prefixIcon: Icon(Icons.lock),
                         fillColor: Colors.white,
                         hintText: "Confirm Password",
@@ -128,7 +128,7 @@ class _MySignupState extends State<MySignup> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 30,
               ),
               Padding(
@@ -140,12 +140,12 @@ class _MySignupState extends State<MySignup> {
                     Navigator.push(context,
                         MaterialPageRoute(builder: (context) => MyLogin()));
                   },
+                  color: Colors.indigo,
                   child: Text(
                     'SIGNUP',
                     style: TextStyle(
                         color: Colors.white, fontWeight: FontWeight.w900),
                   ),
-                  color: Colors.indigo,
                 ),
               )
             ],

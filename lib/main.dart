@@ -37,14 +37,13 @@ class MyApp extends StatelessWidget {
                         .doc(FirebaseAuth.instance.currentUser?.uid)
                         .snapshots() !=
                     List.empty()) {
-                  return MyhomePage();
+                  return const MyhomePage();
                 } else {
-                  return MyProfile();
+                  return const MyProfile();
                 }
               }
             }
-            return Scaffold(
-             
+            return const Scaffold(
               body: Center(
                 child: CircularProgressIndicator(
                   color: Colors.white,

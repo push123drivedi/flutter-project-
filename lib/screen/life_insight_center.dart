@@ -19,12 +19,12 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
         scrollDirection: Axis.horizontal,
         child: Column(
           children: [
-            SizedBox(
+            const SizedBox(
               height: 60,
             ),
             Center(
               child: Container(
-                child: Text(
+                child: const Text(
                   "Life_insight_page",
                   style: TextStyle(
                       color: Colors.white,
@@ -33,7 +33,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                 ),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 50,
             ),
             Row(
@@ -52,7 +52,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                     ),
                   ),
                 ),
-                Padding(
+                const Padding(
                   padding: EdgeInsetsDirectional.only(start: 20),
                 ),
                 Container(
@@ -66,7 +66,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                     fit: BoxFit.fill,
                   ),
                 ),
-                Padding(
+                const Padding(
                   padding: EdgeInsets.only(left: 20),
                 ),
                 Container(
@@ -82,7 +82,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                 ),
               ],
             ),
-            SizedBox(
+            const SizedBox(
               height: 50,
             ),
             Row(
@@ -101,7 +101,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                     ),
                   ),
                 ),
-                Padding(
+                const Padding(
                   padding: EdgeInsetsDirectional.only(start: 20),
                 ),
                 Container(
@@ -115,7 +115,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                     fit: BoxFit.fill,
                   ),
                 ),
-                Padding(
+                const Padding(
                   padding: EdgeInsets.only(left: 20),
                 ),
                 Container(
@@ -131,7 +131,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                 ),
               ],
             ),
-            SizedBox(
+            const SizedBox(
               height: 50,
             ),
             Row(
@@ -150,7 +150,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                     ),
                   ),
                 ),
-                Padding(
+                const Padding(
                   padding: EdgeInsetsDirectional.only(start: 20),
                 ),
                 Container(
@@ -164,7 +164,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                     fit: BoxFit.fill,
                   ),
                 ),
-                Padding(
+                const Padding(
                   padding: EdgeInsets.only(left: 20),
                 ),
                 Container(
@@ -184,7 +184,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
         ),
       ),
       bottomNavigationBar: BottomAppBar(
-        shape: CircularNotchedRectangle(),
+        shape: const CircularNotchedRectangle(),
         child: Container(
           decoration: BoxDecoration(color: Colors.blue[900]),
           height: 60,
@@ -194,7 +194,7 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  SizedBox(
+                  const SizedBox(
                     width: 15,
                   ),
                   MaterialButton(
@@ -202,10 +202,10 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                       Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => MyhomePage()));
+                              builder: (context) => const MyhomePage()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.home),
@@ -215,10 +215,10 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                   MaterialButton(
                     onPressed: () {
                       Navigator.push(context,
-                          MaterialPageRoute(builder: (context) => Mysupport()));
+                          MaterialPageRoute(builder: (context) => const Mysupport()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.chat),
@@ -228,10 +228,10 @@ class _Mylife_insight_centerState extends State<Mylife_insight_center> {
                   MaterialButton(
                     onPressed: () {
                       Navigator.push(context,
-                          MaterialPageRoute(builder: (context) => MyProfile()));
+                          MaterialPageRoute(builder: (context) => const MyProfile()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.people),

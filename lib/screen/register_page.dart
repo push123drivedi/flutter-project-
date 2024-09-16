@@ -16,7 +16,7 @@ class _MYregister_pageState extends State<MYregister_page> {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            SizedBox(
+            const SizedBox(
               height: 100,
             ),
             Padding(
@@ -24,7 +24,7 @@ class _MYregister_pageState extends State<MYregister_page> {
                 horizontal: 100,
               ),
               child: Container(
-                child: Text(
+                child: const Text(
                   "Register",
                   style: TextStyle(
                       color: Colors.white,
@@ -33,17 +33,17 @@ class _MYregister_pageState extends State<MYregister_page> {
                 ),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 20,
             ),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "Name",
                       border: OutlineInputBorder(
@@ -54,11 +54,11 @@ class _MYregister_pageState extends State<MYregister_page> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "Date of Birth",
                       border: OutlineInputBorder(
@@ -69,11 +69,11 @@ class _MYregister_pageState extends State<MYregister_page> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "Gender",
                       border: OutlineInputBorder(
@@ -84,11 +84,11 @@ class _MYregister_pageState extends State<MYregister_page> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "Email",
                       border: OutlineInputBorder(
@@ -99,11 +99,11 @@ class _MYregister_pageState extends State<MYregister_page> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "Mobile",
                       border: OutlineInputBorder(
@@ -114,11 +114,11 @@ class _MYregister_pageState extends State<MYregister_page> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "Adress",
                       border: OutlineInputBorder(
@@ -129,11 +129,11 @@ class _MYregister_pageState extends State<MYregister_page> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "Zip Code",
                       border: OutlineInputBorder(
@@ -144,11 +144,11 @@ class _MYregister_pageState extends State<MYregister_page> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "State",
                       border: OutlineInputBorder(
@@ -159,11 +159,11 @@ class _MYregister_pageState extends State<MYregister_page> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 20),
               child: Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.all(Radius.circular(20))),
                 child: TextFormField(
-                  decoration: InputDecoration(
+                  decoration: const InputDecoration(
                       fillColor: Colors.white,
                       hintText: "password",
                       border: OutlineInputBorder(
@@ -178,14 +178,14 @@ class _MYregister_pageState extends State<MYregister_page> {
                 minWidth: 550,
                 onPressed: () {
                   Navigator.push(context,
-                      MaterialPageRoute(builder: (context) => Myconsumer()));
+                      MaterialPageRoute(builder: (context) => const Myconsumer()));
                 },
+                color: Colors.indigo,
                 child: Text(
                   'Register now',
                   style: TextStyle(
                       color: Colors.white, fontWeight: FontWeight.w900),
                 ),
-                color: Colors.indigo,
               ),
             ),
           ],

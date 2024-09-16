@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:namo_app/home_page.dart';
 
 class Mydashboard extends StatefulWidget {
+  const Mydashboard({super.key});
+
   @override
   State<Mydashboard> createState() => _MydashboardState();
 }
@@ -19,16 +21,16 @@ class _MydashboardState extends State<Mydashboard> {
             child: Container(
               height: 100,
               width: 200,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(5),
+                color: Colors.indigo[900],
+              ),
               child: Text(
                 'Dashboard \nYOUR RESULT',
                 style: TextStyle(
                     color: Colors.white,
                     fontSize: 24,
                     fontWeight: FontWeight.w400),
-              ),
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(5),
-                color: Colors.indigo[900],
               ),
             ),
           ),
@@ -40,7 +42,7 @@ class _MydashboardState extends State<Mydashboard> {
                 minWidth: 100,
                 color: Colors.blue[900],
                 onPressed: () {},
-                child: Text(
+                child: const Text(
                   "See More",
                   style: TextStyle(
                     color: Colors.white,
@@ -54,7 +56,7 @@ class _MydashboardState extends State<Mydashboard> {
           Padding(
             padding: const EdgeInsets.only(left: 120, top: 20),
             child: Container(
-              child: Text(
+              child: const Text(
                 'POLICY ANALYSIS',
                 style: TextStyle(
                     color: Colors.white,
@@ -64,8 +66,8 @@ class _MydashboardState extends State<Mydashboard> {
             ),
           ),
           Row(children: [
-            Padding(
-              padding: const EdgeInsets.only(left: 20, top: 30),
+            const Padding(
+              padding: EdgeInsets.only(left: 20, top: 30),
               child: RotatedBox(
                 quarterTurns: -1,
                 child: Text(
@@ -79,7 +81,7 @@ class _MydashboardState extends State<Mydashboard> {
             ),
             Padding(
               padding: const EdgeInsets.only(left: 30),
-              child: Container(
+              child: SizedBox(
                 height: 197,
                 width: 250,
                 child: Image.asset("assets/images/graph.png"),
@@ -89,7 +91,7 @@ class _MydashboardState extends State<Mydashboard> {
           Padding(
             padding: const EdgeInsets.only(left: 120),
             child: Container(
-              child: Text(
+              child: const Text(
                 'DISTRICTS WISE',
                 style: TextStyle(
                     color: Colors.white,
@@ -98,7 +100,7 @@ class _MydashboardState extends State<Mydashboard> {
               ),
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 20,
           ),
           Padding(
@@ -131,14 +133,14 @@ class _MydashboardState extends State<Mydashboard> {
       floatingActionButton: FloatingActionButton(
         onPressed: () {},
         backgroundColor: Colors.white,
-        child: Icon(
+        child: const Icon(
           Icons.camera_alt,
           color: Colors.black,
         ),
       ),
       floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
       bottomNavigationBar: BottomAppBar(
-        shape: CircularNotchedRectangle(),
+        shape: const CircularNotchedRectangle(),
         child: Container(
           decoration: BoxDecoration(color: Colors.blue[900]),
           height: 60,
@@ -148,7 +150,7 @@ class _MydashboardState extends State<Mydashboard> {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  SizedBox(
+                  const SizedBox(
                     width: 15,
                   ),
                   MaterialButton(
@@ -156,10 +158,10 @@ class _MydashboardState extends State<Mydashboard> {
                       Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => MyhomePage()));
+                              builder: (context) => const MyhomePage()));
                     },
                     minWidth: 50,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.home),
@@ -169,7 +171,7 @@ class _MydashboardState extends State<Mydashboard> {
                   MaterialButton(
                     onPressed: () {},
                     minWidth: 50,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.chat),
@@ -186,7 +188,7 @@ class _MydashboardState extends State<Mydashboard> {
                     MaterialButton(
                       onPressed: () {},
                       minWidth: 50,
-                      child: Column(
+                      child: const Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Icon(Icons.notifications),
@@ -196,7 +198,7 @@ class _MydashboardState extends State<Mydashboard> {
                     MaterialButton(
                       onPressed: () {},
                       minWidth: 50,
-                      child: Column(
+                      child: const Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Icon(Icons.bookmark),

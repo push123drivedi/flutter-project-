@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 class MyPage extends StatefulWidget {
+  const MyPage({super.key});
+
   @override
   State<MyPage> createState() => _MyPageState();
 }
@@ -14,7 +16,7 @@ class _MyPageState extends State<MyPage> {
         padding: const EdgeInsets.only(top: 100),
         child: Column(
           children: [
-            SizedBox(
+            const SizedBox(
               height: 40,
               width: 450,
             ),
@@ -26,7 +28,7 @@ class _MyPageState extends State<MyPage> {
               width: 220,
               child: Center(child: Image.asset('assets/images/domain.png')),
             ),
-            SizedBox(
+            const SizedBox(
               height: 40,
               width: 450,
             ),
@@ -40,7 +42,7 @@ class _MyPageState extends State<MyPage> {
                 child: Image.asset('assets/images/policy.png'),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 40,
               width: 450,
             ),

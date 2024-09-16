@@ -18,15 +18,15 @@ class _MyGovtPolicyState extends State<MyGovtPolicy> {
       backgroundColor: Colors.indigo[900],
       body: Column(
         children: [
-          Padding(
-            padding: const EdgeInsets.only(top: 90),
+          const Padding(
+            padding: EdgeInsets.only(top: 90),
             child: Text(
               'Domain of policy',
               style:
                   TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
           Padding(
@@ -34,19 +34,19 @@ class _MyGovtPolicyState extends State<MyGovtPolicy> {
               horizontal: 20,
             ),
             child: Container(
-              decoration: BoxDecoration(
+              decoration: const BoxDecoration(
                   color: Colors.white,
                   borderRadius: BorderRadius.all(Radius.circular(20))),
               child: TextFormField(
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     fillColor: Colors.white,
                     border: OutlineInputBorder(
                         borderRadius: BorderRadius.all(Radius.circular(20)))),
               ),
             ),
           ),
-          Padding(
-            padding: const EdgeInsets.only(top: 10),
+          const Padding(
+            padding: EdgeInsets.only(top: 10),
             child: Text(
               'Year of policy',
               style:
@@ -56,19 +56,19 @@ class _MyGovtPolicyState extends State<MyGovtPolicy> {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
             child: Container(
-              decoration: BoxDecoration(
+              decoration: const BoxDecoration(
                   color: Colors.white,
                   borderRadius: BorderRadius.all(Radius.circular(20))),
               child: TextFormField(
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     fillColor: Colors.white,
                     border: OutlineInputBorder(
                         borderRadius: BorderRadius.all(Radius.circular(20)))),
               ),
             ),
           ),
-          Padding(
-            padding: const EdgeInsets.only(
+          const Padding(
+            padding: EdgeInsets.only(
               top: 10,
             ),
             child: Text(
@@ -80,18 +80,18 @@ class _MyGovtPolicyState extends State<MyGovtPolicy> {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
             child: Container(
-              decoration: BoxDecoration(
+              decoration: const BoxDecoration(
                   color: Colors.white,
                   borderRadius: BorderRadius.all(Radius.circular(20))),
               child: TextFormField(
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     fillColor: Colors.white,
                     border: OutlineInputBorder(
                         borderRadius: BorderRadius.all(Radius.circular(20)))),
               ),
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 20,
           ),
           MaterialButton(
@@ -102,7 +102,7 @@ class _MyGovtPolicyState extends State<MyGovtPolicy> {
               Navigator.push(context,
                   MaterialPageRoute(builder: (context) => Mydashboard()));
             },
-            child: Text(
+            child: const Text(
               'Upload',
               style: TextStyle(
                   color: Colors.white,
@@ -113,66 +113,70 @@ class _MyGovtPolicyState extends State<MyGovtPolicy> {
         ],
       ),
       bottomNavigationBar: BottomAppBar(
-  shape: CircularNotchedRectangle(),
-  child: Container(
-    decoration: BoxDecoration(color: Colors.blue[900]),
-    height: 60,
-    child: Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-      children: <Widget>[
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            SizedBox(
-              width: 15,
-            ),
-            MaterialButton(
-              onPressed: () {
-                Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                        builder: (context) => MyhomePage()));
-              },
-              minWidth: 110,
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
+        shape: const CircularNotchedRectangle(),
+        child: Container(
+          decoration: BoxDecoration(color: Colors.blue[900]),
+          height: 60,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: <Widget>[
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Icon(Icons.home),
+                  const SizedBox(
+                    width: 15,
+                  ),
+                  MaterialButton(
+                    onPressed: () {
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => const MyhomePage()));
+                    },
+                    minWidth: 110,
+                    child: const Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.home),
+                      ],
+                    ),
+                  ),
+                  MaterialButton(
+                    onPressed: () {
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => const Mysupport()));
+                    },
+                    minWidth: 110,
+                    child: const Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.chat),
+                      ],
+                    ),
+                  ),
+                  MaterialButton(
+                    onPressed: () {
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => const MyProfile()));
+                    },
+                    minWidth: 110,
+                    child: const Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.people),
+                      ],
+                    ),
+                  ),
                 ],
               ),
-            ),
-            MaterialButton(
-              onPressed: () {
-                Navigator.push(context,
-                    MaterialPageRoute(builder: (context) => Mysupport()));
-              },
-              minWidth: 110,
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Icon(Icons.chat),
-                ],
-              ),
-            ),
-            MaterialButton(
-              onPressed: () {
-                Navigator.push(context,
-                    MaterialPageRoute(builder: (context) => MyProfile()));
-              },
-              minWidth: 110,
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Icon(Icons.people),
-                ],
-              ),
-            ),
-          ],
+            ],
+          ),
         ),
-      ],
-    ),
-  ),
-),
+      ),
     );
   }
 }

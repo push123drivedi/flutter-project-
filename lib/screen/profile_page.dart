@@ -19,8 +19,8 @@ class _MyProfileState extends State<MyProfile> {
         body: SingleChildScrollView(
           child: Column(
             children: [
-              Padding(
-                padding: const EdgeInsets.only(left: 30, top: 50),
+              const Padding(
+                padding: EdgeInsets.only(left: 30, top: 50),
                 child: Text(
                   'Profile',
                   style: TextStyle(
@@ -49,7 +49,7 @@ class _MyProfileState extends State<MyProfile> {
                   Padding(
                     padding: const EdgeInsets.only(left: 90, top: 20),
                     child: Container(
-                      child: Text('User \n xxxxxxx8789'),
+                      child: const Text('User \n xxxxxxx8789'),
                     ),
                   ),
                 ]),
@@ -60,6 +60,7 @@ class _MyProfileState extends State<MyProfile> {
                   height: 50,
                   minWidth: 550,
                   onPressed: () {},
+                  color: Colors.white,
                   child: Text(
                     'My Account',
                     style: TextStyle(
@@ -67,7 +68,6 @@ class _MyProfileState extends State<MyProfile> {
                         fontSize: 18,
                         fontWeight: FontWeight.w900),
                   ),
-                  color: Colors.white,
                 ),
               ),
               Padding(
@@ -79,8 +79,9 @@ class _MyProfileState extends State<MyProfile> {
                     Navigator.push(
                         context,
                         MaterialPageRoute(
-                            builder: (context) => Myprofile_edit()));
+                            builder: (context) => const Myprofile_edit()));
                   },
+                  color: Colors.white,
                   child: Text(
                     'Edit Profile',
                     style: TextStyle(
@@ -88,7 +89,6 @@ class _MyProfileState extends State<MyProfile> {
                         fontSize: 18,
                         fontWeight: FontWeight.w900),
                   ),
-                  color: Colors.white,
                 ),
               ),
               Padding(
@@ -98,8 +98,9 @@ class _MyProfileState extends State<MyProfile> {
                   minWidth: 550,
                   onPressed: () {
                     Navigator.push(context,
-                        MaterialPageRoute(builder: (context) => Mysupport()));
+                        MaterialPageRoute(builder: (context) => const Mysupport()));
                   },
+                  color: Colors.white,
                   child: Text(
                     'Help & Support',
                     style: TextStyle(
@@ -107,7 +108,6 @@ class _MyProfileState extends State<MyProfile> {
                         fontSize: 18,
                         fontWeight: FontWeight.w900),
                   ),
-                  color: Colors.white,
                 ),
               ),
               Padding(
@@ -120,6 +120,7 @@ class _MyProfileState extends State<MyProfile> {
                     Navigator.push(context,
                         MaterialPageRoute(builder: (context) => MyLogin()));
                   },
+                  color: Colors.white,
                   child: Text(
                     'Logout',
                     style: TextStyle(
@@ -127,7 +128,6 @@ class _MyProfileState extends State<MyProfile> {
                         fontSize: 18,
                         fontWeight: FontWeight.w900),
                   ),
-                  color: Colors.white,
                 ),
               ),
               Padding(
@@ -136,6 +136,7 @@ class _MyProfileState extends State<MyProfile> {
                   height: 50,
                   minWidth: 550,
                   onPressed: () {},
+                  color: Colors.white,
                   child: Text(
                     'About',
                     style: TextStyle(
@@ -143,7 +144,6 @@ class _MyProfileState extends State<MyProfile> {
                         fontSize: 18,
                         fontWeight: FontWeight.w900),
                   ),
-                  color: Colors.white,
                 ),
               ),
             ],

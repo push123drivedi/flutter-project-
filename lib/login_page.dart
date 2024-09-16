@@ -5,6 +5,8 @@ import 'package:namo_app/screen/signup_page.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 
 class MyLogin extends StatefulWidget {
+  const MyLogin({super.key});
+
   @override
   State<MyLogin> createState() => _MyLoginState();
 }
@@ -42,9 +44,30 @@ class _MyLoginState extends State<MyLogin> {
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 Padding(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 230, vertical: 20),
-                  child: Container(
+                  padding: const EdgeInsets.only(
+                    top: 50,
+                    left: 250,
+                  ),
+                  child: TextButton(
+                    onPressed: () {
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => MyhomePage(),
+                          ));
+                    },
+                    child: Text(
+                      'Skip>',
+                      style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 20,
+                          fontWeight: FontWeight.w600),
+                    ),
+                  ),
+                ),
+                const Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 200, vertical: 5),
+                  child: SizedBox(
                     height: 90,
                     width: 181,
                     child: Text(
@@ -52,7 +75,7 @@ class _MyLoginState extends State<MyLogin> {
                       style: TextStyle(
                           fontSize: 26,
                           fontWeight: FontWeight.w900,
-                          color: Colors.white),
+                          color: Colors.black),
                     ),
                   ),
                 ),
@@ -63,7 +86,7 @@ class _MyLoginState extends State<MyLogin> {
                     width: 226,
                   ),
                 ),
-                SizedBox(
+                const SizedBox(
                   height: 300,
                 ),
                 Padding(
@@ -77,7 +100,7 @@ class _MyLoginState extends State<MyLogin> {
                           borderRadius: BorderRadius.circular(9)),
                       child: TextButton(
                         onPressed: () {
-                          signInWithGoogle();
+                          // signInWithGoogle();
                         },
                         child: const Text(
                           'Login',

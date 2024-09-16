@@ -20,6 +20,7 @@ class _MySplashState extends State<MySplash> {
     Mysplash.isLogin(context);
   }
 
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.indigo[900],

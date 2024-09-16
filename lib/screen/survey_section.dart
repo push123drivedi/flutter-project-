@@ -22,12 +22,12 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              SizedBox(
+              const SizedBox(
                 height: 40,
               ),
               Center(
                 child: Container(
-                  child: Text(
+                  child: const Text(
                     'SURVEY SECTION',
                     style: TextStyle(
                         color: Colors.white,
@@ -36,7 +36,7 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 50,
               ),
               Padding(
@@ -63,7 +63,7 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
                         ),
                       ),
                     ),
-                    Padding(
+                    const Padding(
                       padding: EdgeInsetsDirectional.only(start: 20),
                     ),
                     GestureDetector(
@@ -108,7 +108,7 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
                             ),
                           ),
                         )),
-                    Padding(
+                    const Padding(
                       padding: EdgeInsetsDirectional.only(start: 20),
                     ),
                     Container(
@@ -143,7 +143,7 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
                         ),
                       ),
                     ),
-                    Padding(
+                    const Padding(
                       padding: EdgeInsetsDirectional.only(start: 20),
                     ),
                     Container(
@@ -178,7 +178,7 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
                         ),
                       ),
                     ),
-                    Padding(
+                    const Padding(
                       padding: EdgeInsetsDirectional.only(start: 20),
                     ),
                     Container(
@@ -200,7 +200,7 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
         ),
       ),
       bottomNavigationBar: BottomAppBar(
-        shape: CircularNotchedRectangle(),
+        shape: const CircularNotchedRectangle(),
         child: Container(
           decoration: BoxDecoration(color: Colors.blue[900]),
           height: 60,
@@ -210,7 +210,7 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  SizedBox(
+                  const SizedBox(
                     width: 15,
                   ),
                   MaterialButton(
@@ -218,10 +218,10 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
                       Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => MyhomePage()));
+                              builder: (context) => const MyhomePage()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.home),
@@ -231,10 +231,10 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
                   MaterialButton(
                     onPressed: () {
                       Navigator.push(context,
-                          MaterialPageRoute(builder: (context) => Mysupport()));
+                          MaterialPageRoute(builder: (context) => const Mysupport()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.chat),
@@ -244,10 +244,10 @@ class _Mysurvey_sectionState extends State<Mysurvey_section> {
                   MaterialButton(
                     onPressed: () {
                       Navigator.push(context,
-                          MaterialPageRoute(builder: (context) => MyProfile()));
+                          MaterialPageRoute(builder: (context) => const MyProfile()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.people),

@@ -32,10 +32,10 @@ class _MyhomePageState extends State<MyhomePage> {
               ),
               Padding(
                 padding: const EdgeInsets.all(15),
-                child: Container(
-                  height: 110,
+                child: SizedBox(
+                  height: 105,
                   width: 150,
-                  child: Text(
+                  child: const Text(
                     'Join the community to monitor the change and make your own change for a Growing nation',
                     style: TextStyle(color: Colors.white, fontSize: 18),
                   ),
@@ -46,10 +46,10 @@ class _MyhomePageState extends State<MyhomePage> {
                 child: Container(
                   decoration: BoxDecoration(
                       borderRadius: BorderRadiusDirectional.circular(5),
-                      color: Color.fromARGB(66, 167, 148, 142)),
+                      color: const Color.fromARGB(66, 167, 148, 142)),
                   height: 100,
                   width: 150,
-                  child: Center(
+                  child: const Center(
                     child: Text(
                       'Community',
                       style: TextStyle(color: Colors.white, fontSize: 20),
@@ -58,7 +58,7 @@ class _MyhomePageState extends State<MyhomePage> {
                 ),
               ),
             ]),
-            SizedBox(
+            const SizedBox(
               height: 50,
             ),
             Row(
@@ -70,7 +70,7 @@ class _MyhomePageState extends State<MyhomePage> {
                         Navigator.push(
                             context,
                             MaterialPageRoute(
-                                builder: (context) => MyGovtPolicy()));
+                                builder: (context) => const MyGovtPolicy()));
                       },
                       child: Container(
                         decoration: BoxDecoration(
@@ -81,7 +81,7 @@ class _MyhomePageState extends State<MyhomePage> {
                         child: Image.asset('assets/images/gov.png'),
                       ),
                     )),
-                Padding(
+                const Padding(
                   padding: EdgeInsetsDirectional.only(start: 20),
                 ),
                 InkWell(
@@ -89,7 +89,7 @@ class _MyhomePageState extends State<MyhomePage> {
                       Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => MYregister_page()));
+                              builder: (context) => const MYregister_page()));
                     },
                     child: Container(
                       decoration: BoxDecoration(
@@ -101,7 +101,7 @@ class _MyhomePageState extends State<MyhomePage> {
                     ))
               ],
             ),
-            SizedBox(
+            const SizedBox(
               height: 20,
             ),
             Row(
@@ -113,7 +113,8 @@ class _MyhomePageState extends State<MyhomePage> {
                         Navigator.push(
                             context,
                             MaterialPageRoute(
-                                builder: (context) => Mylife_insight_center()));
+                                builder: (context) =>
+                                    const Mylife_insight_center()));
                       },
                       child: Container(
                         decoration: BoxDecoration(
@@ -124,7 +125,7 @@ class _MyhomePageState extends State<MyhomePage> {
                         child: Image.asset('assets/images/Life.png'),
                       ),
                     )),
-                Padding(
+                const Padding(
                   padding: EdgeInsetsDirectional.only(start: 20),
                 ),
                 InkWell(
@@ -132,7 +133,7 @@ class _MyhomePageState extends State<MyhomePage> {
                       Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => Mysurvey_page()));
+                              builder: (context) => const Mysurvey_page()));
                     },
                     child: Container(
                       decoration: BoxDecoration(
@@ -144,14 +145,14 @@ class _MyhomePageState extends State<MyhomePage> {
                     ))
               ],
             ),
-            SizedBox(
+            const SizedBox(
               height: 70,
             ),
           ],
         ),
       ),
       bottomNavigationBar: BottomAppBar(
-        shape: CircularNotchedRectangle(),
+        shape: const CircularNotchedRectangle(),
         child: Container(
           decoration: BoxDecoration(color: Colors.blue[900]),
           height: 60,
@@ -161,7 +162,7 @@ class _MyhomePageState extends State<MyhomePage> {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  SizedBox(
+                  const SizedBox(
                     width: 15,
                   ),
                   MaterialButton(
@@ -169,10 +170,10 @@ class _MyhomePageState extends State<MyhomePage> {
                       Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => MyhomePage()));
+                              builder: (context) => const MyhomePage()));
                     },
-                    minWidth: 110,
-                    child: Column(
+                    minWidth: 100,
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.home),
@@ -181,11 +182,13 @@ class _MyhomePageState extends State<MyhomePage> {
                   ),
                   MaterialButton(
                     onPressed: () {
-                      Navigator.push(context,
-                          MaterialPageRoute(builder: (context) => Mysupport()));
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => const Mysupport()));
                     },
-                    minWidth: 110,
-                    child: Column(
+                    minWidth: 100,
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.chat),
@@ -194,11 +197,13 @@ class _MyhomePageState extends State<MyhomePage> {
                   ),
                   MaterialButton(
                     onPressed: () {
-                      Navigator.push(context,
-                          MaterialPageRoute(builder: (context) => MyProfile()));
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => const MyProfile()));
                     },
-                    minWidth: 110,
-                    child: Column(
+                    minWidth: 100,
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.people),

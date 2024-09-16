@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 
 class Notifications_page extends StatefulWidget {
   static String routeName = "/notifications";
+
+  const Notifications_page({super.key});
   @override
   State<Notifications_page> createState() => _Notifications_pageState();
 }
@@ -12,13 +14,13 @@ class _Notifications_pageState extends State<Notifications_page> {
     return Scaffold(
         backgroundColor: Colors.indigo[900],
         body: Column(children: [
-          SizedBox(
+          const SizedBox(
             height: 100,
           ),
           Padding(
             padding: const EdgeInsets.only(left: 50),
             child: Container(
-              child: Text(
+              child: const Text(
                 'Notification',
                 style: TextStyle(
                     color: Colors.white,
@@ -35,7 +37,7 @@ class _Notifications_pageState extends State<Notifications_page> {
                 decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(10),
                     color: Colors.white),
-                child: ListTile(
+                child: const ListTile(
                   title: Text('Hi Anastassia!'
                       '                                                                                           '
                       'Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor'),
@@ -49,7 +51,7 @@ class _Notifications_pageState extends State<Notifications_page> {
                 decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(10),
                     color: Colors.white),
-                child: ListTile(
+                child: const ListTile(
                   title: Text('Hi Anastassia!'
                       '                                                                                           '
                       'Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor'),
@@ -63,7 +65,7 @@ class _Notifications_pageState extends State<Notifications_page> {
                 decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(10),
                     color: Colors.white),
-                child: ListTile(
+                child: const ListTile(
                   title: Text('Hi Anastassia!'
                       '                                                                                           '
                       'Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor'),

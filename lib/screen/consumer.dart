@@ -14,15 +14,15 @@ class _MyconsumerState extends State<Myconsumer> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color.fromARGB(255, 54, 77, 207),
+      backgroundColor: const Color.fromARGB(255, 54, 77, 207),
       body: Column(children: [
-        SizedBox(
+        const SizedBox(
           height: 50,
         ),
         Container(
           child: Row(
             children: [
-              Column(
+              const Column(
                 children: [
                   Text(
                     "Welcome ",
@@ -44,7 +44,7 @@ class _MyconsumerState extends State<Myconsumer> {
             ],
           ),
         ),
-        SizedBox(
+        const SizedBox(
           height: 30,
         ),
         Row(children: [
@@ -55,15 +55,15 @@ class _MyconsumerState extends State<Myconsumer> {
           ),),
           InkWell(child:
           Padding(
-            padding: EdgeInsets.only(left: 20),
+            padding: const EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/upload.png'),
           ),),InkWell(child:
           Padding(
-            padding: EdgeInsets.only(left: 20),
+            padding: const EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/location.png'),
           ),),
         ]),
-        SizedBox(
+        const SizedBox(
           height: 30,
         ),InkWell(child:
         Row(children: [
@@ -74,15 +74,15 @@ class _MyconsumerState extends State<Myconsumer> {
             ),
           ),
           Padding(
-            padding: EdgeInsets.only(left: 20),
+            padding: const EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/activity2.png'),
           ),
           Padding(
-            padding: EdgeInsets.only(left: 20),
+            padding: const EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/community.png'),
           ),
         ]),),
-        SizedBox(
+        const SizedBox(
           height: 30,
         ),InkWell(child:
         Row(children: [
@@ -93,19 +93,19 @@ class _MyconsumerState extends State<Myconsumer> {
             ),
           ),
           Padding(
-            padding: EdgeInsets.only(left: 20),
+            padding: const EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/reward.png'),
           ),
           Padding(
-            padding: EdgeInsets.only(left: 20),
+            padding: const EdgeInsets.only(left: 20),
             child: Image.asset('assets/images/social.png'),
           ),
         ]),),
-        SizedBox(
+        const SizedBox(
           height: 30,
         ),
         Padding(
-          padding: EdgeInsets.only(left: 0),
+          padding: const EdgeInsets.only(left: 0),
           
           child:InkWell(child: Container(
             height: 75,
@@ -116,11 +116,11 @@ class _MyconsumerState extends State<Myconsumer> {
             child: Image.asset('assets/images/education.png'),
           ),),
         ),
-        SizedBox(
+        const SizedBox(
           height: 20,
         ),
         Padding(
-          padding: EdgeInsets.only(left: 0),
+          padding: const EdgeInsets.only(left: 0),
           child:InkWell(
             onTap: () {
               setState(() {
@@ -133,10 +133,10 @@ class _MyconsumerState extends State<Myconsumer> {
             decoration: BoxDecoration(
                 borderRadius: BorderRadiusDirectional.circular(5),
                 color: Colors.blue[900]),
-            child: Row(
+            child: const Row(
               children: [
                 Padding(
-                  padding: const EdgeInsetsDirectional.only(start: 20),
+                  padding: EdgeInsetsDirectional.only(start: 20),
                   child: Text(
                     'Camera',
                     style: TextStyle(
@@ -146,7 +146,7 @@ class _MyconsumerState extends State<Myconsumer> {
                   ),
                 ),
                 Padding(
-                  padding: const EdgeInsetsDirectional.only(start: 100),
+                  padding: EdgeInsetsDirectional.only(start: 100),
                   child: Icon(
                     Icons.camera_alt,
                     color: Colors.black,
@@ -159,7 +159,7 @@ class _MyconsumerState extends State<Myconsumer> {
         ))
       ]),
       bottomNavigationBar: BottomAppBar(
-  shape: CircularNotchedRectangle(),
+  shape: const CircularNotchedRectangle(),
   child: Container(
     decoration: BoxDecoration(color: Colors.blue[900]),
     height: 60,
@@ -169,7 +169,7 @@ class _MyconsumerState extends State<Myconsumer> {
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            SizedBox(
+            const SizedBox(
               width: 15,
             ),
             MaterialButton(
@@ -177,10 +177,10 @@ class _MyconsumerState extends State<Myconsumer> {
                 Navigator.push(
                     context,
                     MaterialPageRoute(
-                        builder: (context) => MyhomePage()));
+                        builder: (context) => const MyhomePage()));
               },
               minWidth: 110,
-              child: Column(
+              child: const Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Icon(Icons.home),
@@ -190,10 +190,10 @@ class _MyconsumerState extends State<Myconsumer> {
             MaterialButton(
               onPressed: () {
                 Navigator.push(context,
-                    MaterialPageRoute(builder: (context) => Mysupport()));
+                    MaterialPageRoute(builder: (context) => const Mysupport()));
               },
               minWidth: 110,
-              child: Column(
+              child: const Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Icon(Icons.chat),
@@ -203,10 +203,10 @@ class _MyconsumerState extends State<Myconsumer> {
             MaterialButton(
               onPressed: () {
                 Navigator.push(context,
-                    MaterialPageRoute(builder: (context) => MyProfile()));
+                    MaterialPageRoute(builder: (context) => const MyProfile()));
               },
               minWidth: 110,
-              child: Column(
+              child: const Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Icon(Icons.people),

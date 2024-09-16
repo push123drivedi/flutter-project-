@@ -18,13 +18,13 @@ class _Mysurvey_pageState extends State<Mysurvey_page> {
       backgroundColor: Colors.indigo[900],
       body: Column(
         children: [
-          SizedBox(
+          const SizedBox(
             height: 100,
           ),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 100),
             child: Container(
-              child: Text(
+              child: const Text(
                 'ALL SURVEY',
                 style: TextStyle(
                     color: Colors.white,
@@ -33,14 +33,14 @@ class _Mysurvey_pageState extends State<Mysurvey_page> {
               ),
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 80,
             width: 399,
           ),
           InkWell(
             onTap: () {
               Navigator.push(context,
-                  MaterialPageRoute(builder: (context) => Mysurvey_section()));
+                  MaterialPageRoute(builder: (context) => const Mysurvey_section()));
             },
             child: Container(
               decoration: BoxDecoration(
@@ -55,7 +55,7 @@ class _Mysurvey_pageState extends State<Mysurvey_page> {
               ),
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 60,
           ),
           Container(
@@ -71,7 +71,7 @@ class _Mysurvey_pageState extends State<Mysurvey_page> {
         ],
       ),
       bottomNavigationBar: BottomAppBar(
-        shape: CircularNotchedRectangle(),
+        shape: const CircularNotchedRectangle(),
         child: Container(
           decoration: BoxDecoration(color: Colors.blue[900]),
           height: 60,
@@ -81,7 +81,7 @@ class _Mysurvey_pageState extends State<Mysurvey_page> {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  SizedBox(
+                  const SizedBox(
                     width: 15,
                   ),
                   MaterialButton(
@@ -89,10 +89,10 @@ class _Mysurvey_pageState extends State<Mysurvey_page> {
                       Navigator.push(
                           context,
                           MaterialPageRoute(
-                              builder: (context) => MyhomePage()));
+                              builder: (context) => const MyhomePage()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.home),
@@ -102,10 +102,10 @@ class _Mysurvey_pageState extends State<Mysurvey_page> {
                   MaterialButton(
                     onPressed: () {
                       Navigator.push(context,
-                          MaterialPageRoute(builder: (context) => Mysupport()));
+                          MaterialPageRoute(builder: (context) => const Mysupport()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.chat),
@@ -115,10 +115,10 @@ class _Mysurvey_pageState extends State<Mysurvey_page> {
                   MaterialButton(
                     onPressed: () {
                       Navigator.push(context,
-                          MaterialPageRoute(builder: (context) => MyProfile()));
+                          MaterialPageRoute(builder: (context) => const MyProfile()));
                     },
                     minWidth: 110,
-                    child: Column(
+                    child: const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(Icons.people),
